@@ -1,4 +1,4 @@
-# Storytelling com dados — Grupo XX  *(rascunho do checkpoint 2)*
+# Storytelling com dados — Grupo 06  *(rascunho do checkpoint 2)*
 
 ## 1. Identificação
 - Membros: Karen Juliana Báez González (22551695), Lucas Eduardo Siqueira dos Santos (22251137), Luna Veiga Horta Braga (22551154), Samuel Davi Silva de Lima Chagas (22352935)
@@ -8,7 +8,7 @@
 
 ## 2. Pergunta, persona e Big Idea
 - Pergunta norteadora: com o que se sabe antes da estreia (orçamento, duração, gênero, idioma e data), dá para prever quanto um filme fatura e se ele vai ser bem avaliado? O orçamento ajuda mais em qual das duas?
-- Persona: Carla, 38 anos, dona de uma pequena produtora audiovisual em Manaus, decidindo quanto investir no primeiro longa. Entende de cinema e orçamento, não de programação.
+- Persona: Carla, 38 anos, dona de uma pequena produtora audiovisual em Manaus, decidindo quanto investir no primeiro longa. Entende de cinema e de orçamento, mas não de análise de dados.
 - Big Idea (uma frase): dinheiro compra bilheteria, não aplauso. Entre os grandes sucessos, o orçamento é a principal pista para o faturamento e quase nenhuma para a nota.
 - ABT:
     - E os estúdios apostam orçamentos cada vez maiores, esperando bilheteria e aplauso,
