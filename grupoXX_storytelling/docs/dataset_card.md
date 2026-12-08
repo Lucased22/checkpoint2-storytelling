@@ -1,4 +1,4 @@
-# Dataset Card — Cinema: orçamento, bilheteria e recepção
+﻿# Dataset Card — Cinema: orçamento, bilheteria e recepção
 
 Modelo conforme **Apêndice A** do enunciado (Trabalho 1 — Aquisição de Dados).  
 Checklist dos entregáveis: [`ENTREGAVEIS.md`](ENTREGAVEIS.md) · Setup do repo: [`../README.md`](../README.md).
@@ -45,7 +45,7 @@ Checklist dos entregáveis: [`ENTREGAVEIS.md`](ENTREGAVEIS.md) · Setup do repo:
 3. **Left join** resultado ⟕ Letterboxd em **`tmdb_id`**.
 4. Sem casamento por título (evita ambiguidade de strings).
 
-Log completo: `docs/proveniencia.jsonl` (timestamp, fonte, URL mascarando API keys, método, status HTTP, observação).
+Log completo: `docs/proveniencia.md` (timestamp, fonte, URL mascarando API keys, método, status HTTP, observação). Original da coleta em JSONL: `docs/proveniencia.jsonl`.
 
 ## A.3 Dicionário de variáveis
 
@@ -135,6 +135,6 @@ Base tratada: `dados_tratados/base_tratada.parquet` (e espelho CSV).
 | Notebook | `coleta_cinema.ipynb` |
 | Brutos | `dados_brutos/tmdb_raw.csv`, `omdb_raw.csv`, `letterboxd_raw.csv` |
 | Tratado | `dados_tratados/base_tratada.parquet` (+ `.csv`) |
-| Proveniência | `docs/proveniencia.jsonl` |
+| Proveniência | `docs/proveniencia.md` (+ original `docs/proveniencia.jsonl`) |
 | robots | `docs/robots_verificacao.md` |
 | Repositório | https://github.com/Lucased22/trabalho01-aquisicao-cinema |
