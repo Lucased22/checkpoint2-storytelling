@@ -1,4 +1,4 @@
-# Storytelling com dados — Grupo 06  *(rascunho do checkpoint 2)*
+# Storytelling com dados  *(rascunho do checkpoint 2)*
 
 ## 1. Identificação
 - Membros: Karen Juliana Báez González (22551695), Lucas Eduardo Siqueira dos Santos (22251137), Luna Veiga Horta Braga (22551154), Samuel Davi Silva de Lima Chagas (22352935)
